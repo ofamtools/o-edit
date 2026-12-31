@@ -280,6 +280,9 @@ type Table struct {
 
 ## `ofam.dev/o-edit/textedit` (`package textedit`)
 
+### Functions
+- `func RuneCellWidth(r rune) int`
+
 ### Types
 #### `type Buffer`
 Buffer is a strictly encapsulated text editor supporting full GNU Readline bindings in insert/input modes, Vim motions in normal mode, and an undo stack so accidental deletions ...

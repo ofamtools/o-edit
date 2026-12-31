@@ -28,7 +28,7 @@ type lineSpan struct {
 	SoftEnd   bool
 }
 
-func runeCellWidth(r rune) int {
+func RuneCellWidth(r rune) int {
 	if r == '\t' {
 		return 1
 	}
@@ -105,7 +105,7 @@ func wrapCellsLineAt(runes []rune, cursor, width int) lineSpan {
 		if !unicode.IsSpace(r) && curW > 0 && (i == 0 || unicode.IsSpace(runes[i-1])) {
 			wordW := 0
 			for j := i; j < len(runes) && !unicode.IsSpace(runes[j]); j++ {
-				wordW += runeCellWidth(runes[j])
+				wordW += RuneCellWidth(runes[j])
 			}
 			if curW+wordW > width && wordW <= width {
 				if cursor >= lineStart && cursor < i {
@@ -116,7 +116,7 @@ func wrapCellsLineAt(runes []rune, cursor, width int) lineSpan {
 			}
 		}
 
-		rw := runeCellWidth(r)
+		rw := RuneCellWidth(r)
 		if curW > 0 && rw > 0 && curW+rw > width {
 			if cursor >= lineStart && cursor < i {
 				return lineSpan{Start: lineStart, End: i, NextStart: i, SoftEnd: true}
