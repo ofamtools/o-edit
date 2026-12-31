@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 180" width="800" height="180" role="img" aria-label="o-edit">
+  <title>o-edit — Headless Vim modal editor, format-preserving splicer and Readline buffer</title>
+  <!-- Background card -->
+  <rect x="1" y="1" width="798" height="178" rx="20" fill="#fdf7ed" stroke="#e6d5bc" stroke-width="1.5"/>
+  <!-- Right-side minimal decorative geometry -->
+  <line x1="744" y1="42" x2="744" y2="138" stroke="#e6d5bc" stroke-width="1.5" stroke-linecap="round"/>
+  <circle cx="762" cy="64" r="3.5" fill="#e08a2c"/>
+  <circle cx="762" cy="90" r="3.5" fill="#e08a2c" opacity="0.55"/>
+  <circle cx="762" cy="116" r="3.5" fill="#b89778" opacity="0.45"/>
+
+  <!-- Emblem: split abstract text-line bars with an amber cursor caret and mode dot -->
+  <g transform="translate(36, 38)">
+    <rect width="104" height="104" rx="22" fill="#2a1a12" stroke="#4a3530" stroke-width="1.5"/>
+    <!-- Subtle inner page border -->
+    <rect x="11" y="13" width="82" height="78" rx="11" fill="#1f130d" stroke="#4a3530" stroke-width="1.2"/>
+    <!-- Gutter rule -->
+    <line x1="30" y1="21" x2="30" y2="83" stroke="#4a3530" stroke-width="1.2"/>
+    <!-- Gutter line ticks -->
+    <rect x="18" y="25" width="6" height="3" rx="1.5" fill="#593d30"/>
+    <rect x="18" y="39" width="6" height="3" rx="1.5" fill="#593d30"/>
+    <rect x="18" y="53" width="6" height="3" rx="1.5" fill="#ffb43a"/>
+    <rect x="18" y="67" width="6" height="3" rx="1.5" fill="#593d30"/>
+    <!-- Mode indicator dot in bottom-left gutter -->
+    <circle cx="21" cy="79" r="7.5" fill="#ffb43a" opacity="0.24"/>
+    <circle cx="21" cy="79" r="4" fill="#ffb43a"/>
+    <circle cx="21" cy="79" r="1.5" fill="#fff1d6"/>
+
+    <!-- Line 1 split bars -->
+    <rect x="37" y="24" width="20" height="5" rx="2.5" fill="#7a5a44"/>
+    <rect x="61" y="24" width="24" height="5" rx="2.5" fill="#593d30"/>
+    <!-- Line 2 split bars -->
+    <rect x="37" y="38" width="14" height="5" rx="2.5" fill="#593d30"/>
+    <rect x="55" y="38" width="26" height="5" rx="2.5" fill="#9a6c47"/>
+    <!-- Line 3 (active line) split by glowing amber cursor caret -->
+    <circle cx="62" cy="54.5" r="16" fill="#ffb43a" opacity="0.24"/>
+    <rect x="37" y="52" width="19" height="5" rx="2.5" fill="#fff1d6"/>
+    <rect x="60" y="44" width="4.5" height="21" rx="2.2" fill="#ffb43a"/>
+    <rect x="61.2" y="46.5" width="2" height="16" rx="1" fill="#ffe3a0"/>
+    <rect x="69" y="52" width="16" height="5" rx="2.5" fill="#d6a46a"/>
+    <!-- Line 4 split bars -->
+    <rect x="37" y="66" width="28" height="5" rx="2.5" fill="#6e4e3a"/>
+    <rect x="69" y="66" width="12" height="5" rx="2.5" fill="#4a3530"/>
+    <!-- Line 5 short bar -->
+    <rect x="37" y="77" width="34" height="4" rx="2" fill="#4a3530"/>
+  </g>
+
+  <!-- Typography -->
+  <text x="168" y="64" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="600" letter-spacing="1.2" fill="#b86412">ofam.dev/o-edit</text>
+  <text x="168" y="110" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="44" font-weight="700" letter-spacing="-0.8" fill="#241a12">o-edit</text>
+  <text x="168" y="140" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" fill="#6b513e">Headless Vim modal editor, format-preserving splicer &amp; Readline buffer</text>
+</svg>
